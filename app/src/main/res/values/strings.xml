@@ -1,0 +1,418 @@
+<resources>
+    <string name="app_name">Elkoffa</string>
+    <string name="title_activity_maps">Elkoffa</string>
+
+    <string name="msg_token_fmt"></string>
+    <string name="connexion">Connexion</string>
+    <string name="inscription">Instription</string>
+    <string name="sipasinscript">Si Pas Inscrit</string>
+    <string name="pasdeconnection">Pas De Connexion</string>
+    <string name="myservice">My Connection Service</string>
+    <string name="retour_produit">Retour</string>
+
+
+    <string name="channel_description">channel_description</string>
+    <string name="channel_name">channel_name</string>
+    <string name="preferer_titre">Etablissements Preferer</string>
+
+    <string name="valider_produit">Panier</string>
+
+    <string name="menubar_suivi_left_label">Etablissement</string>
+
+    <string name="magasin_fermer">Magasin fermer</string>
+    <string name="magasin_ouvert">Magasin ouvert</string>
+
+    <string name="quantite_titre">Quantité</string>
+    <string name="quantite_ok_button">Panier</string>
+    <string name="quantite_cancel_button">Annuler</string>
+    <string name="quantite_label">Quantité</string>
+
+    <string name="navigator_panier">Panier</string>
+    <string name="navigator_livraison">Livraison</string>
+    <string name="navigator_adresse">Adresse</string>
+    <string name="navigator_contact">Contact</string>
+    <string name="navigator_validation">Validation</string>
+
+    <string name="livraison_normal">NORMAL</string>
+    <string name="livraison_normal_text">La livraison normale s\'etand sur une periode de 24heures apres la confirmation de la commande avec seulement le coup du traget et ne comprend aucun sur coup.</string>
+    <string name="livraison_express">EXPRESS</string>
+    <string name="livraison_express_text">La livraison express s\'etand sur une periode de 3 heures apres la confirmation de la commande avec le coup du traget plus un sur coup de 500DA</string>
+
+    <string name="adresse_course_distance_label">Distance : </string>
+    <string name="tarif_course_label">Tarif : </string>
+    <string name="invalide_adresse_course_text">Mahleureureusement cette adresse et loin du perimettre de livraisosn de cette etablissement</string>
+    <string name="valide_adresse_course_text">Valider la course </string>
+    <string name="adresse_etablissement_distance_label">Distance de Livraison : </string>
+    <string name="tarif_duree_label">Duree : </string>
+
+    <string name="contact_title">Valider Un Contact</string>
+    <string name="contact_button_envoi">Valider</string>
+    <string name="contatc_info">Un sms sera envoyer pour valider le numéro selectionné</string>
+    <string name="contact_label_for_telephone">Numéro de Mobil</string>
+    <string name="contact_hint">Ex 0515658712</string>
+    <string name="code_info">Pour valider ce numero Veillez envoyer un message SMS "Oui" sur le numero suivant -> 0553 026 058</string>
+    <string name="contact_label_for_code">Validation</string>
+    <string name="code_hint">Ex 208125</string>
+    <string name="contact_button_code">Valider</string>
+
+    <string name="menubar_livraison_left_label">Magasin</string>
+    <string name="menubar_livraison_right_label">Adresse</string>
+    <string name="activity_title">Mode De Livraison</string>
+    <string name="livraison_valider_button">Valider</string>
+
+    <string name="menubar_adresse_left_label">Livraison</string>
+    <string name="menubar_adresse_right_label">Contact</string>
+    <string name="valider_button_adresse">Valider</string>
+    <string name="adresse_title">Adresse De Livraison</string>
+
+    <string name="menubar_contact_left_label">Adresse</string>
+    <string name="menubar_contact_right_label">Validation</string>
+
+    <string name="menubar_validation_left_label">Contact</string>
+    <string name="menubar_validation_right_label">Validation</string>
+
+    <string name="menubar_panier_left_label">Etablissement</string>
+
+    <string name="inscriptionUserName">Pseudonyme</string>
+    <string name="inscriptionEmail">Boite eMail</string>
+    <string name="inscriptionMotDePasse">Mot De Passe</string>
+    <string name="inscriptionReMotDePasse">Retappez Le Mot Passe</string>
+    <string name="inscriptionEnregistrer">Enregistrer</string>
+    <string name="inscriptionPhone">Numero Du Mobil</string>
+
+    <string name="facebook_app_id">142890320993415</string>
+    <string name="fb_login_protocol_scheme">fb92b8c46b55952729ebe62a9e3863df15</string>
+    <string name="facebook_client_token">260e70f4cdfeef92431e047f6a0c2508</string>
+
+    <string name="user_name">User Name</string>
+    <string name="mot_de_passe">Mot de Passe</string>
+
+    <string name="newLocationProviderActiver">Activer</string>
+    <string name="newLocationProviderAnnuler">Annuler</string>
+    <string name="newLocationProvider1">Cette Application necessite la Geolocalisation</string>
+
+    <string name="ma_position">position</string>
+    <string name="imagedescription">image etablissement logo</string>
+    <string name="visiter">Visiter</string>
+    <string name="ajouter">Ajouter</string>
+    <string name="menuicon">Menu</string>
+    <string name="profile">Profile</string>
+    <string name="panier">Panier</string>
+    <string name="accueil">Accueil</string>
+    <dimen name="navigation_icon_size">48dp</dimen>
+    <string name="promotion">Promotion</string>
+    <string name="epicerie">Epicerie</string>
+    <string name="epicerie_sucree">Epicerie Sucree</string>
+    <string name="surgeles">Surgeles</string>
+    <string name="nettoyages">Nettoyages</string>
+    <string name="hygienne">Hygienne</string>
+    <string name="baute">Baute</string>
+    <string name="bebe">Bebé</string>
+    <string name="maison">Maison</string>
+    <string name="mode">Mode</string>
+    <string name="artisanat">Artisanat</string>
+    <string name="bijouterie">Bijouterie</string>
+    <string name="poterie">Poterie</string>
+    <string name="couturier">Couturier</string>
+    <string name="vannerie">Vannerie</string>
+    <string name="dinanderie">Dinanderie</string>
+    <string name="ebenisterie">Ebenisterie</string>
+    <string name="tapisserie">Tapisserie</string>
+    <string name="styliste">Styliste</string>
+    <string name="kabyle">Kabyle</string>
+    <string name="algeroise">Algeroise</string>
+    <string name="constantinoise">Constantinoise</string>
+    <string name="bio">Bio</string>
+    <string name="dattes">Dattes</string>
+    <string name="miels">Miels</string>
+    <string name="viandes">Viandes</string>
+    <string name="boucherie">Boucherie</string>
+    <string name="volailles">Volailles</string>
+    <string name="poissons">Poissons</string>
+    <string name="fruits_et_legumes">Fruits Et Legumes</string>
+
+    <string name="pizza">Pizza</string>
+    <string name="burgers">Burgers</string>
+    <string name="sandwitch">Sandwitch</string>
+    <string name="plats">Plats</string>
+    <string name="dessers">Dessers</string>
+
+    <string name="baute_hygiene_bio">Baute et Hygiene Bio</string>
+    <string name="tout_bio">Tout Cosmetiques Bio</string>
+
+    <string name="retour_categorie">Retour</string>
+    
+    <string name="tout_epicerie">Tout Epicerie</string>
+    <string name="pates">Pates, Riz et Feculents</string>
+    <string name="pains">Pains</string>
+    <string name="cafe">Cafe, The et Poudre Chocolat</string>
+    <string name="frais">Frais</string>
+    <string name="boissons">Boissons</string>
+    <string name="conserves">Conserves et Bocaux</string>
+    <string name="salees">Salees</string>
+    <string name="sel">Sel, Epices, Bouillons et Soupes</string>
+    <string name="huiles">Huiles, Graisses, Sauces, Vinaigres et Vinaigrettes</string>
+    
+    <string name="tout_epicerie_sucree">Tout Epicerie Sucree</string>
+    <string name="produits_patisserie">Sucres, Farines et Produits Patisserie</string>
+    <string name="cereals">Cereals</string>
+    <string name="biscuits">Biscuits</string>
+    <string name="confiserie">Confiserie</string>
+    <string name="confitures">Confitures</string>
+    <string name="pates_a_tartiner">Pates a Tartiner</string>
+
+    <string name="tout_surgeles">Tout Surgeles</string>
+    <string name="divers">Divers</string>
+    <string name="glaces">Glaces</string>
+
+    <string name="tout_nettoyages">Tout Nettoyages</string>
+    <string name="produits_nettoyages">Produits Nettoyages</string>
+    <string name="essuie_tout">Essuie Tout</string>
+    <string name="lessive">Lessive</string>
+    <string name="vaisselle">Vaisselle</string>
+    <string name="desodorisants">Desodorisants</string>
+    <string name="insecticides">Insecticides</string>
+    <string name="accessoires">Accessoires</string>
+
+    <string name="tout_hygienne">Tout Hygienne</string>
+    <string name="covid19">COVID19</string>
+    <string name="dentaire">Dentaire</string>
+    <string name="cheveux">Cheveux</string>
+    <string name="corp">Corp</string>
+    <string name="feminine">Frminine</string>
+
+    <string name="tout_baute">Tout Baute</string>
+    <string name="coffrets">Les Coffrets</string>
+    <string name="homme">Homme</string>
+    <string name="deo_homme">Deodorants Homme</string>
+    <string name="deo_femme">Deodorants Femme</string>
+    <string name="les_cheveux">Les Cheveux</string>
+    <string name="le_corp">Le Corps</string>
+    <string name="le_visage">Le Visage</string>
+    <string name="mains_pieds">Les Mains et Pieds</string>
+
+    <string name="tout_bebe">Tout Bebé</string>
+    <string name="lait">Laits et Cereales</string>
+    <string name="couche">Couches et Culottes</string>
+    <string name="toilette">Toilette et Soins</string>
+
+    <string name="tout_maison">Tout Maison</string>
+    <string name="cuisine">Cuisine</string>
+
+    <string name="tout_mode">Tout Mode</string>
+    <string name="mode_femme">Femme</string>
+    <string name="mode_homme">Homme</string>
+
+    <string name="tout_artisanat">Tout Artisanat</string>
+    <string name="poterier">Poterie</string>
+    <string name="tapis">Tapis</string>
+    <string name="bijoux">Bijoux</string>
+
+    <string name="tout_bijouterie">Tout Bijouterie</string>
+    <string name="boucles">Boucles d\'Oreilles</string>
+    <string name="coliers">Coliers</string>
+    <string name="parures">Parures</string>
+    <string name="bracellets">Bracellets</string>
+    <string name="bagues">Bagues</string>
+
+
+    <string name="tout_poterie">Tout Poterie</string>
+
+    <string name="tout_couturier">Tout Couturier</string>
+
+    <string name="tout_vannerie">Tout Vannerie</string>
+
+    <string name="tout_dinanderie">Tout Dinanderie</string>
+
+    <string name="tout_ebenisterie">Tout Ebenisterie</string>
+
+    <string name="tout_tapisserie">Tout Tapisserie</string>
+
+    <string name="tout_styliste">Tout Styliste</string>
+
+    <string name="tout_kabyle">Tout Styliste</string>
+    <string name="robe_kabyle">Robe</string>
+    <string name="robe_de_fete">Robe De Fete</string>
+
+    <string name="tout_algeroise">Tout Styliste</string>
+
+    <string name="tout_constantinoise">Tout Styliste</string>
+
+    <string name="tout_viandes">Tout Viandes</string>
+    <string name="viandes_rouge">Viandes Rouge</string>
+    <string name="viandes_volailles">Volailles</string>
+
+    <string name="tout_boucherie">Tout Boucherie</string>
+    <string name="viandes_bovine">Viandes Bovine</string>
+    <string name="viandes_ovine">Viandes Ovine</string>
+    <string name="viandes_divers">Divers</string>
+
+    <string name="tout_volailles">Tout Volailles</string>
+    <string name="poulet">Poulet</string>
+    <string name="dinde">Dinde</string>
+    <string name="volailles_divers">Divers</string>
+
+
+    <string name="tout_fruitsetlegumes">Tout Fruits et Legumes</string>
+    <string name="fruits">Fruits</string>
+    <string name="legumes">Legumes</string>
+    <string name="epices">Epices</string>
+    <string name="saumures">Saumures</string>
+
+
+    <string name="tout_patisserie">Tout Patisserie</string>
+    <string name="patisserie">Patisserie</string>
+    <string name="viennoiserie">Viennoiserie</string>
+    <string name="gateaux_secs">Gateaux Secs</string>
+
+
+    <string name="tout_dattes">Tout Dattes</string>
+    <string name="dattes_derives">Derives</string>
+
+    <string name="tout_miels">Tout Miels</string>
+    <string name="miels_derives">Derives</string>
+
+
+    <string name="tout_poissons">Tout Poissons</string>
+    <string name="poissons_poissons">Poissons</string>
+    <string name="fruits_de_mer">Fruits de Mer</string>
+
+
+
+
+    <string name="feculents_pates">Pates</string>
+    <string name="feculents_riz">Riz</string>
+    <string name="feculents_couscous">Couscous et Semoules</string>
+    <string name="feculents_nouilles">Nouilles</string>
+    <string name="feculents_legumes_secs">Legumes Secs</string>
+    <string name="feculents_purees">Purees</string>
+
+    <string name="cafe_moulu">Moulu</string>
+    <string name="cafe_capsule">Capsule</string>
+    <string name="cafe_instantane">Instantane</string>
+    <string name="cafe_the">Thé</string>
+
+    <string name="frais_oeufs">Oeufs</string>
+    <string name="frais_laits">Laits</string>
+    <string name="frais_fromages">Fromages</string>
+    <string name="frais_cremes">Cremes</string>
+    <string name="frais_yaourts">Yaourts</string>
+    <string name="frais_beurres">Beurres et Margarines</string>
+
+
+
+
+    <string name="boissons_eau">Eau</string>
+    <string name="boissons_jus">Jus</string>
+    <string name="boissons_gazeuse">Gazeuse</string>
+
+
+    <string name="salees_chips">Chips</string>
+    <string name="salees_fruits_secs">Fruits Secs</string>
+
+
+    <string name="huiles_vinaigres">Huiles et Graisses</string>
+    <string name="sauces_vinaigres">Sauces, Vinaigres et Vinaigrettes</string>
+
+
+
+    <string name="farines">Farines</string>
+    <string name="assila">Sucres et Assila</string>
+    <string name="fruits_secs">Fruits Secs</string>
+    <string name="flans">Preparations Gateaux et Flans</string>
+    <string name="aide_patisserie">Aide a la Patisserie</string>
+
+
+    <string name="cereals_adult">Adult</string>
+    <string name="cereals_enfant">Enfants</string>
+
+
+    <string name="tablettes">Tablettes de Chocolat</string>
+    <string name="confiserie_chocolate">Confiserie Chocolaté</string>
+    <string name="oriental">Oriental</string>
+    <string name="bonbon">Bobon</string>
+
+
+    <string name="multi_usages">Multi-Usages</string>
+    <string name="vitres_meubles">Vitres et Meubles</string>
+    <string name="sol">Produits pour Sol</string>
+    <string name="produits_cuisine">Produits de la Cuisine et de la Sale de Bain</string>
+    <string name="produits_wc">Produits WC et Eau de Javel</string>
+    <string name="deboucheurs">Deboucheurs</string>
+
+    <string name="ballais_serpilleres">Ballais et Serpilleres</string>
+    <string name="sacs_poubelle">Sacs Poubelle</string>
+
+    <string name="vaisselle_mains">Mains</string>
+    <string name="vaisselle_machine">Machine</string>
+
+    <string name="lessive_mains">Mains</string>
+    <string name="lessive_machine">Machine</string>
+
+    <string name="shampoings">Shampoings</string>
+    <string name="apres_shampoings">Apres-Shampoings</string>
+    <string name="masques_huiles">Masques et Huiles</string>
+    <string name="shampoings_homme">Shampoings Homme</string>
+
+    <string name="savon">Savon</string>
+    <string name="gels_douches">Gels et Creme Douches</string>
+    <string name="gels_douches_homme">Gels Douches Homme</string>
+    <string name="gels_douches_enfant">Gels Douches Enfant</string>
+
+    <string name="baute_homme_creme">Creme</string>
+    <string name="baute_homme_cheveux">Cheveux</string>
+    <string name="baute_homme_rasage">Rasage</string>
+
+    <string name="huiles_masques">Huiles et Masques</string>
+    <string name="mousses_laques">Mousses, Laques et Gels</string>
+    <string name="coloration_cheveux">Coloration Cheveux</string>
+    <string name="cheveux_accessoires">Accessoires</string>
+
+    <string name="epilation_rasage">Epilation et Rasages</string>
+    <string name="produits_solaires">Produits Solaires</string>
+    <string name="laits_hydratants">Laits Hydratants et Soin Corps</string>
+    <string name="eau_de_toilette">Eau de Toilette et Eau de Rose</string>
+
+    <string name="demaquillants_nettoyants">Demaquillants et Nettoyants</string>
+    <string name="masques_gommages">Masques et Gommages</string>
+    <string name="soin_visage">Soin du Visage</string>
+    <string name="maquillages">Maquillages</string>
+
+    <string name="ongles">Ongles</string>
+
+    <string name="amballages">Amballages et Conservation</string>
+
+
+    <string name="merci">Merci!, de votre confiance et d\'avoir choisi(e) Elkoffa, votre commande sera prie en charge rapidement.
+          Un partenaire va vous appellez avant de proceder a la livraison.</string>
+    <string name="merci_button">Ok</string>
+
+    <string name="google_map_traking">traking commande</string>
+    <string name="traking_textview">Traking..</string>
+
+    <string name="reloging_button">RELOGING</string>
+    <string name="logo_text">Elkoffa</string>
+
+    <string name="titre_nom">Nom</string>
+    <string name="titre_prix">Prix</string>
+    <string name="titre_qtt">Qtt</string>
+    <string name="titre_totale">Totale</string>
+
+    <string name="encaissement_montant">Montant</string>
+    <string name="encaissement_course">Course</string>
+    <string name="encaissement_totale">Totale</string>
+
+    <string name="rate_valider">evaluer</string>
+    <string name="rate_annuler">annuler</string>
+    <string name="rate_message">message</string>
+
+    <string name="annuler_text">Votre commande est mahleureusement annulée</string>
+    <string name="annuler_cause">Pour cause de non reponse au telephone.!</string>
+
+    <string name="error_missing_permissions">Probleme application pour manque de permission</string>
+
+    <string name="resultatVide">Aucun resultat trouvé</string>
+    <string name="aucun_resultat">Aucun resultat trouvé</string>
+
+
+</resources>

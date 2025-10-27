@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+
+
+
+    <RelativeLayout
+        android:id="@+id/rate_livreur_layout"
+        android:layout_width="0px"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintWidth_percent="0.80"
+        android:layout_marginTop="50dp"
+        android:background="@drawable/roundedpicturesview"
+        >
+
+
+
+        <ImageView
+            android:id="@+id/rate_image_livreur"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"
+            android:src="@drawable/ic_user_profile"
+            />
+
+
+
+        <TextView
+            android:id="@+id/rate_identifiant_livreur"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@+id/rate_image_livreur"
+            android:layout_toRightOf="@+id/rate_image_livreur"
+            android:layout_marginLeft="10dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="20dp"
+            />
+
+
+
+        <TextView
+            android:id="@+id/rate_pseudo_livreur"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@+id/rate_image_livreur"
+            android:layout_toRightOf="@+id/rate_image_livreur"
+            android:layout_below="@+id/rate_identifiant_livreur"
+            android:layout_marginLeft="10dp"
+            android:layout_marginStart="10dp"
+            />
+
+
+
+        <LinearLayout
+            android:id="@+id/rate_rate_etoiles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_toEndOf="@+id/rate_image_livreur"
+            android:layout_toRightOf="@+id/rate_image_livreur"
+            android:layout_below="@id/rate_pseudo_livreur"
+            >
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+
+
+
+
+
+
+    <TextView
+        android:id="@+id/rate_tooltip"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintWidth_percent=".9"
+        app:layout_constraintTop_toBottomOf="@+id/rate_livreur_layout"
+        app:layout_constraintBottom_toTopOf="@+id/rate_layout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:text="Evaluer le service du Livreur avec une echel d'etoiles de 5 et un message de votre appreciation."
+        android:textAlignment="center"
+        />
+
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rate_layout"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/rate_tooltip"
+        app:layout_constraintBottom_toTopOf="@+id/rate_massage"
+        >
+
+    </LinearLayout>
+
+
+    <EditText
+        android:id="@+id/rate_massage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/rate_message"
+        android:autofillHints="@string/rate_message"
+        android:inputType="text"
+        app:layout_constraintWidth_percent="0.8"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/rate_layout"
+        app:layout_constraintBottom_toTopOf="@+id/rate_valider"
+        />
+
+
+
+    <Button
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:id="@+id/rate_annuler"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/rate_annuler"
+        android:layout_marginBottom="50dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginLeft="30dp"
+        android:paddingEnd="30dp"
+        android:paddingRight="30dp"
+        android:paddingLeft="30dp"
+        android:paddingStart="30dp"
+        />
+
+
+    <Button
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:id="@+id/rate_valider"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/rate_valider"
+        android:layout_marginBottom="50dp"
+        android:paddingEnd="30dp"
+        android:paddingRight="30dp"
+        android:paddingLeft="30dp"
+        android:paddingStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:layout_marginRight="30dp"
+        />
+
+
+
+
+    <FrameLayout
+        android:id="@+id/rate_progressbar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/colorBleuclair"
+        android:visibility="gone"
+        >
+
+        <ProgressBar
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            style="?android:attr/progressBarStyleInverse"
+            android:indeterminate="true"
+            />
+
+    </FrameLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

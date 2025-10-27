@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="65dp"
+    android:background="@color/colorPrimaryDark"
+    >
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        >
+
+
+
+    <RelativeLayout
+        android:id="@+id/panier_layout"
+        android:layout_width="44dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        >
+    <ImageView
+        android:id="@+id/menubar_panier"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="10dp"
+        android:onClick="onClickButtonMenu"
+        android:background="@drawable/ic_panier"
+        />
+
+        <TextView
+            android:id="@+id/menubar_panier_up"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:background="@drawable/roundedimage"
+            android:textSize="8sp"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="9dp"
+            android:layout_marginTop="4dp"
+            android:textAlignment="center"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:lineHeight="22dp"
+            android:textColor="@color/rouge"
+            />
+    </RelativeLayout>
+
+
+
+
+
+    <ImageView
+        android:id="@+id/menubar_profile"
+        android:layout_toStartOf="@+id/panier_layout"
+        android:layout_centerVertical="true"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="10dp"
+        android:onClick="onClickButtonMenu"
+        android:background="@drawable/ic_user_profile"
+        />
+
+
+
+
+        <ImageView
+            android:id="@+id/suivi_icon"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true"
+            android:onClick="onClickButtonMenu"
+            android:background="@drawable/animation_list"
+            android:visibility="gone"
+            />
+
+
+
+
+
+        <ImageView
+            android:id="@+id/menubar_menu"
+            android:layout_toEndOf="@+id/menubar_home"
+            android:layout_centerVertical="true"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:scaleType="centerInside"
+            android:layout_marginStart="10dp"
+            android:onClick="onClickButtonMenu"
+            android:background="@drawable/ic_icon_menu"
+            />
+
+
+
+
+    <ImageView
+        android:id="@+id/menubar_home"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="40dp"
+        android:onClick="onClickButtonMenu"
+        android:background="@drawable/ic_arrow_right"
+        />
+
+    </RelativeLayout>
+
+
+    <TextView
+        android:id="@+id/menubar_horaire"
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:layout_alignParentBottom="true"
+        android:textSize="8sp"
+        android:background="@color/rouge"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:textAlignment="center"
+        android:gravity="center"
+        />
+
+
+
+
+
+</RelativeLayout>

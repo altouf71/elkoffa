@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:visibility="gone"
+    android:id="@+id/quantite_layout"
+    android:background="#FFFFFF"
+    android:clickable="true"
+    android:focusable="true"
+    >
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintWidth_percent="0.7"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:background="#ECEBEB"
+        android:clickable="true"
+        android:focusable="true"
+        >
+
+    <TextView
+        android:id="@+id/quantite_titre"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:text="@string/quantite_titre"
+        android:textAlignment="center"
+        android:textSize="26sp"
+        android:background="#C3C1C1"
+        />
+
+        <TextView
+            android:id="@+id/quantite_nom"
+            app:layout_constraintTop_toBottomOf="@+id/quantite_titre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:paddingBottom="5dp"
+            android:paddingTop="5dp"
+            android:layout_marginStart="5dp"
+            />
+
+        <TextView
+            android:id="@+id/quantite_prix"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@+id/quantite_nom"
+            android:layout_marginTop="20dp"
+            android:textSize="22sp"
+            android:textColor="@color/rouge"
+            android:textAlignment="textEnd"
+            android:layout_marginEnd="20dp"
+            />
+
+        <NumberPicker
+            android:id="@+id/quantite_choix"
+            android:layout_width="0dp"
+            android:orientation="vertical"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@+id/quantite_prix"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintWidth_percent="0.3"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            />
+<!--
+        <TextView
+            android:id="@+id/quantite_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/quantite_label"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/quantite_choix"
+            app:layout_constraintBaseline_toBaselineOf="@+id/quantite_choix"
+            app:layout_constraintVertical_weight="4"
+            />
+-->
+        <Button
+            android:id="@+id/quantite_ok_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@+id/quantite_choix"
+            app:layout_constraintWidth_percent="0.5"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="30dp"
+            android:text="@string/quantite_ok_button"
+            android:background="#C3C1C1"
+            />
+
+        <Button
+            android:id="@+id/quantite_cancel_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@+id/quantite_choix"
+            app:layout_constraintWidth_percent="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="30dp"
+            android:text="@string/quantite_cancel_button"
+            android:background="#C3C1C1"
+            />
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

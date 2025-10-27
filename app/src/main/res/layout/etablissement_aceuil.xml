@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    >
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        >
+
+
+    <TextView
+        android:text="ACCEUIL"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="center"
+        android:paddingBottom="15dp"
+        android:paddingTop="15dp"
+        android:textSize="20sp"
+        />
+
+
+    <ImageView
+        android:id="@+id/image_artisanat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/artisanat1"
+        android:adjustViewBounds="true"
+        android:layout_marginTop="20sp"
+        android:onClick="onClickImageAcceuil"
+        android:visibility="gone"
+        />
+
+    <ImageView
+        android:id="@+id/image_boucherie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/boucherie1"
+        android:adjustViewBounds="true"
+        android:layout_marginTop="20sp"
+        android:onClick="onClickImageAcceuil"
+        android:visibility="gone"
+        />
+
+    <ImageView
+        android:id="@+id/image_pates"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/pates"
+        android:adjustViewBounds="true"
+        android:layout_marginTop="20sp"
+        android:onClick="onClickImageAcceuil"
+        android:visibility="gone"
+        />
+
+    <ImageView
+        android:id="@+id/image_sucree"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/sucree"
+        android:adjustViewBounds="true"
+        android:layout_marginTop="20sp"
+        android:onClick="onClickImageAcceuil"
+        android:visibility="gone"
+        />
+
+    <ImageView
+        android:id="@+id/image_frits_lagumes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/fruits_legumes"
+        android:adjustViewBounds="true"
+        android:layout_marginTop="20sp"
+        android:onClick="onClickImageAcceuil"
+        android:visibility="gone"
+        />
+
+    <ImageView
+        android:id="@+id/image_nettoyages"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/nettoyages"
+        android:adjustViewBounds="true"
+        android:layout_marginTop="20sp"
+        android:onClick="onClickImageAcceuil"
+        android:visibility="gone"
+        />
+
+    <ImageView
+        android:id="@+id/image_hygienne"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/hygiene"
+        android:adjustViewBounds="true"
+        android:layout_marginTop="20sp"
+        android:onClick="onClickImageAcceuil"
+        android:visibility="gone"
+        />
+
+    <ImageView
+        android:id="@+id/image_glace"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/conglees"
+        android:adjustViewBounds="true"
+        android:layout_marginTop="20sp"
+        android:onClick="onClickImageAcceuil"
+        android:visibility="gone"
+        />
+
+    <ImageView
+        android:id="@+id/image_baute"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/baute"
+        android:adjustViewBounds="true"
+        android:layout_marginTop="20sp"
+        android:onClick="onClickImageAcceuil"
+        android:visibility="gone"
+        />
+
+    <ImageView
+        android:id="@+id/image_mode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/mode1"
+        android:adjustViewBounds="true"
+        android:layout_marginTop="20sp"
+        android:onClick="onClickImageAcceuil"
+        android:visibility="gone"
+        />
+
+    </LinearLayout>
+
+
+</ScrollView>

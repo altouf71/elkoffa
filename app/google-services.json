@@ -1,0 +1,97 @@
+{
+  "project_info": {
+    "project_number": "982835084188",
+    "project_id": "arctic-bee-351122",
+    "storage_bucket": "arctic-bee-351122.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982835084188:android:f4a679d82ca7e3888f6659",
+        "android_client_info": {
+          "package_name": "com.residence.elkoffa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "108131004881477861423",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASvHBeOePZdR_t8A7EmhhP6R8-D3IsTGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "108131004881477861423",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982835084188:android:d01cf0827c11fce98f6659",
+        "android_client_info": {
+          "package_name": "com.residence.elkoffaetablissement"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "108131004881477861423",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASvHBeOePZdR_t8A7EmhhP6R8-D3IsTGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "108131004881477861423",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982835084188:android:0db255cd6b24f9788f6659",
+        "android_client_info": {
+          "package_name": "com.residence.marcher"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "108131004881477861423",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASvHBeOePZdR_t8A7EmhhP6R8-D3IsTGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "108131004881477861423",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

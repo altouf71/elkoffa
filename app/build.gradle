@@ -1,0 +1,155 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace "com.residence.elkoffa"
+    compileSdkVersion 34
+    //buildToolsVersion "33.0.2"
+    buildToolsVersion "34.0.0"
+
+    lintOptions {
+        checkReleaseBuilds true
+        // Or, if you prefer, you can continue to check for errors in release builds,
+        // but continue the build even when errors are found:
+        abortOnError true
+    }
+
+    defaultConfig {
+        applicationId "com.residence.elkoffa"
+        minSdkVersion 19
+        targetSdkVersion 34
+        versionCode 33
+        versionName "1.1.6"
+        multiDexEnabled true
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    configurations{
+        all {
+            exclude module: 'httpclient'
+            exclude module: 'commons-logging'
+            exclude group: 'xpp3', module: 'xpp3'
+            exclude group: 'org.json', module: 'json'
+        }
+        //resolutionStrategy{
+        //    force 'androidx.core:core-ktx:1.6.0'
+        //}
+    }
+
+    buildTypes {
+        debug {
+            //manifestPlaceholders = [mapsKey: "AIzaSyAZyD9iNiK7lYB6vVS6-tyZi_3Y85S3CGs"]
+            manifestPlaceholders = [mapsKey: "AIzaSyAxX0aa6TD-0YIU1mETnorKfD6EMHNOtec"]
+            //manifestPlaceholders = [mapsKey: "AIzaSyASvHBeOePZdR_t8A7EmhhP6R8-D3IsTGY"]
+            //buildConfigField("String", "map_api_key", "AIzaSyAZyD9iNiK7lYB6vVS6-tyZi_3Y85S3CGs")
+            //resValue "string", "google_maps_api_key", "[AIzaSyAZyD9iNiK7lYB6vVS6-tyZi_3Y85S3CGs]"
+            resValue "string", "google_maps_api_key", "AIzaSyAxX0aa6TD-0YIU1mETnorKfD6EMHNOtec"
+        }
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            manifestPlaceholders = [mapsKey: "AIzaSyDMQFFzo7ghTNqj0RhRgtg_xdZCYRBdZl4"]
+            //buildConfigField("String", "map_api_key", "AIzaSyDMQFFzo7ghTNqj0RhRgtg_xdZCYRBdZl4")
+            resValue "string", "google_maps_api_key", "AIzaSyDMQFFzo7ghTNqj0RhRgtg_xdZCYRBdZl4"
+        }
+    }
+
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+
+    //implementation 'androidx.appcompat:appcompat:1.3.0'
+    implementation 'androidx.appcompat:appcompat:1.5.0'
+    //implementation 'androidx.appcompat:appcompat:1.7.0'
+    //implementation 'androidx.constraintlayout:constraintlayout:2.0.4'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'com.android.support.constraint:constraint-layout:2.0.4'
+
+    implementation 'com.google.maps:google-maps-services:0.2.11'
+    implementation 'com.google.maps.android:android-maps-utils:2.3.0'
+    implementation 'org.slf4j:slf4j-nop:1.7.25'
+    //implementation 'com.google.android.gms:play-services-maps:18.0.2'
+    implementation 'com.google.android.gms:play-services-maps:18.1.0'
+    //implementation 'com.google.android.gms:play-services-location:19.0.1'
+    implementation 'com.google.android.gms:play-services-location:20.0.0'
+    implementation 'com.google.android.libraries.places:places:2.6.0'
+    //implementation 'com.google.android.gms:play-services-auth:20.1.0'
+    //implementation 'com.google.android.gms:play-services-auth:20.2.0'
+    implementation 'com.google.android.gms:play-services-auth:21.1.0'
+
+
+    implementation 'androidx.core:core-ktx:1.7.0'
+
+    //noinspection GradleCompatible
+    implementation 'com.android.support:support-core-utils:28.0.0'
+
+    implementation 'com.squareup.okhttp3:okhttp:3.12.12'
+    implementation 'com.squareup.okio:okio:1.17.2'
+    implementation 'com.google.code.findbugs:jsr305:3.0.2'
+
+    testImplementation 'junit:junit:4.12'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.3'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'
+
+    // (Java only)
+    implementation 'androidx.work:work-runtime:2.7.1'
+    // optional - GCMNetworkManager support
+    implementation "androidx.work:work-gcm:2.7.1"
+
+    implementation "androidx.media:media:1.5.0"
+
+    //noinspection GradleCompatible
+    implementation 'com.android.support:gridlayout-v7:22.2.1'
+
+    implementation 'com.github.nkzawa:socket.io-client:0.6.0'
+    implementation 'io.socket:socket.io-client:2.0.0'
+    //{exclude group: 'org.json', module: 'json'})
+    //implementation 'com.google.android.gms:play-services-nearby:18.1.0'
+    //implementation 'com.google.android.gms:play-services-nearby:18.3.0'
+
+    //implementation platform('com.google.firebase:firebase-bom:29.3.1')
+    implementation platform('com.google.firebase:firebase-bom:30.3.1')
+    implementation 'com.google.firebase:firebase-installations:17.0.1'
+    //implementation 'com.google.firebase:firebase-core:17.2.3'
+    //implementation 'com.google.firebase:firebase-messaging:23.0.3'
+    implementation 'com.google.firebase:firebase-messaging:23.0.6'
+    //implementation 'com.google.firebase:firebase-analytics:20.1.2'
+    implementation 'com.google.firebase:firebase-analytics:21.1.0'
+    //implementation 'com.facebook.android:facebook-android-sdk:[4,5)'
+    //implementation 'com.facebook.android:facebook-android-sdk:[8,9)'
+    //implementation 'com.facebook.android:facebook-login:4.30.0'
+    implementation 'com.facebook.android:facebook-login:12.3.0'
+    implementation 'com.facebook.android:facebook-android-sdk:12.3.0'
+
+    implementation 'com.android.support:multidex:1.0.3'
+
+    implementation "androidx.lifecycle:lifecycle-viewmodel:2.4.1"
+    //implementation 'com.google.android.material:material:1.8.0'
+    //implementation 'com.google.android.material:material:1.6.0'
+    implementation 'com.google.android.material:material:1.12.0'
+
+    implementation "com.github.bumptech.glide:glide:4.14.2"
+
+    implementation "com.google.android.gms:play-services-nearby:18.5.0"
+}
+
+
+repositories {
+    maven {
+        url 'https://maven.google.com'
+    }
+}
+
+
+apply plugin: 'com.google.gms.google-services'
+
+//plugins {
+//    id 'com.google.android.libraries.mapsplatform.secrets-gradle-plugin'
+//}

@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@+id/validation_for_activity"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    >
+
+    <TextView
+        android:id="@+id/detailcommande"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:textAlignment="center"
+        android:text="DETAILS DE LA COMMANDE"
+        android:textSize="18sp"
+        android:layout_marginBottom="10dp"
+        android:layout_marginTop="10dp"
+        />
+
+    <LinearLayout
+        android:id="@+id/layoutentete"
+        android:layout_below="@id/detailcommande"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="8"
+        >
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="4"
+            android:text="Produit"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Qtt"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Prix"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:text="Montant"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            />
+
+    </LinearLayout>
+
+
+    <ListView
+        android:id="@+id/invoiceListview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/layoutentete"
+        android:layout_above="@id/layoutTotal"
+        android:layout_marginBottom="20dp"
+        android:layout_marginTop="20dp"
+        >
+    </ListView>
+
+
+    <LinearLayout
+        android:id="@+id/layoutTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_above="@+id/layoutCourse"
+        android:weightSum="5"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="3"
+            android:text="TOTALE : "
+            android:textAlignment="center"
+            android:textSize="23sp"
+            android:textStyle="bold|italic"
+            android:layout_marginBottom="10dp"
+            />
+
+        <TextView
+            android:id="@+id/totaleInvoice"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:textAlignment="center"
+            android:textSize="23sp"
+            android:textColor="@color/colorOrange"
+            android:textStyle="bold|italic"
+            />
+
+    </LinearLayout>
+
+
+
+    <LinearLayout
+        android:id="@+id/layoutCourse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_above="@+id/layoutAPayer"
+        android:weightSum="5"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:id="@+id/titreCourse"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="3"
+            android:text="COURSE : "
+            android:textAlignment="center"
+            android:textSize="23sp"
+            android:textStyle="bold|italic"
+            android:layout_marginBottom="10dp"
+            />
+
+
+
+        <TextView
+            android:id="@+id/prixCourse"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:textAlignment="center"
+            android:textSize="23sp"
+            android:textColor="@color/colorOrange"
+            android:textStyle="bold|italic"
+            />
+
+    </LinearLayout>
+
+
+
+
+    <LinearLayout
+        android:id="@+id/layoutAPayer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_above="@+id/layoutButtons"
+        android:weightSum="5"
+        android:layout_marginBottom="10dp">
+
+
+
+        <TextView
+            android:id="@+id/titreAPayer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="3"
+            android:text="A PAYER : "
+            android:textAlignment="center"
+            android:textSize="23sp"
+            android:textStyle="bold|italic"
+            android:layout_marginBottom="10dp"
+            />
+
+
+        <TextView
+            android:id="@+id/prixAPayer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:textAlignment="center"
+            android:textSize="23sp"
+            android:textColor="@color/colorOrange"
+            android:textStyle="bold|italic"
+            />
+
+    </LinearLayout>
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/layoutButtons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="11"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="20dp"
+        >
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1"
+            />
+
+        <Button
+            android:id="@+id/annulerInvoice"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="4"
+            android:text="Annuler"
+            android:paddingBottom="10dp"
+            android:background="@drawable/rectangle_profiles"
+            android:drawableTop="@mipmap/x_orange_vpetit"
+            />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1"
+            />
+
+        <Button
+            android:id="@+id/valiserInvoide"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="4"
+            android:text="Valider"
+            android:paddingBottom="10dp"
+            android:background="@drawable/rectangle_profiles"
+            android:drawableTop="@mipmap/ok_green_vpetit"
+            />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1"
+            />
+
+    </LinearLayout>
+
+
+<!--
+    <FrameLayout
+        android:id="@+id/progressbar7"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/colorLiteKeyboard"
+        android:visibility="gone"
+        >
+
+        <ProgressBar
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            style="?android:attr/progressBarStyleInverse"
+            android:indeterminate="true"
+            />
+
+    </FrameLayout>
+-->
+
+
+</RelativeLayout>

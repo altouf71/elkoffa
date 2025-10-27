@@ -1,0 +1,1911 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    >
+
+
+    <!-- /////////////////////////////  feculents  //////////////////////////////// -->
+
+
+    <LinearLayout
+        android:id="@+id/rayon_feculents"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/feculents_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/feculents_pates"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/feculents_pates"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/feculents_riz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/feculents_riz"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/feculents_couscous"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/feculents_couscous"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/feculents_nouilles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/feculents_nouilles"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/feculents_legumes_secs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/feculents_legumes_secs"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/feculents_purees"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/feculents_purees"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+    </LinearLayout>
+
+
+
+
+
+
+    <!-- /////////////////////////////  cafe  ///////////////////////////////// -->
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_cafe"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/cafe_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/cafe_moulu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cafe_moulu"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/cafe_capsule"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cafe_capsule"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/cafe_instantane"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cafe_instantane"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/cafe_the"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cafe_the"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+    </LinearLayout>
+
+
+
+
+    <!-- ///////////////////////////////// frais ///////////////////////////////// -->
+
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_frais"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/frais_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/frais_oeufs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/frais_oeufs"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/frais_laits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/frais_laits"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/frais_fromages"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/frais_fromages"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/frais_cremes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/frais_cremes"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/frais_yaourts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/frais_yaourts"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/frais_beurres"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/frais_beurres"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+    </LinearLayout>
+
+
+
+
+
+    <!-- //////////////////////////////////  boissons  //////////////////////////////// -->
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_boissons"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/boissons_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/boissons_eau"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/boissons_eau"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/boissons_jus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/boissons_jus"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/boissons_gazeuse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/boissons_gazeuse"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+    </LinearLayout>
+
+
+
+
+
+
+    <!-- ////////////////////////////////// salees //////////////////////////////// -->
+
+
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_salees"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/salees_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/salees_chips"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/salees_chips"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/salees_fruits_secs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/salees_fruits_secs"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+
+    </LinearLayout>
+
+
+
+
+
+
+    <!-- ////////////////////////////////// huiles et sauces //////////////////////////////// -->
+
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_huiles_sauces"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/huiles_sauces_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/huiles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/huiles_vinaigres"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/sauces"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sauces_vinaigres"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- //////////////////////////////////  produits de la patisserie  //////////////////////////////// -->
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_produits_patisserie"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/produits_patisserie_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/farines"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/farines"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/assila"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/assila"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/fruits_secs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/fruits_secs"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/flans"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/flans"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+        <TextView
+            android:id="@+id/aide_patisserie"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/aide_patisserie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+
+    <!-- /////////////////////////////////  cereals  ///////////////////////////////// -->
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_cereals"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/cereals_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/cereals_adult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cereals_adult"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/cereals_enfant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cereals_enfant"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+    </LinearLayout>
+
+
+
+
+
+
+
+    <!-- ///////////////////////////////// confiserie ///////////////////////////////// -->
+
+
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_confiserie"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/confiserie_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/tablettes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tablettes"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/confiserie_chocolate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/confiserie_chocolate"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/oriental"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/oriental"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/bonbon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/bonbon"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+    </LinearLayout>
+
+
+
+
+
+
+    <!-- /////////////////////////////////  produits netoyants  ///////////////////////////////// -->
+
+
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_produits_nettoyants"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/produits_nettoyants_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/multi_usages"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/multi_usages"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/vitres_meubles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vitres_meubles"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/sol"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sol"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/produits_cuisine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/produits_cuisine"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/produits_wc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/produits_wc"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/deboucheurs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/deboucheurs"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+    </LinearLayout>
+
+
+
+
+
+
+    <!-- /////////////////////////////////  lessive  ///////////////////////////////// -->
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_lessive"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+
+        <TextView
+            android:id="@+id/lessive_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+        <TextView
+            android:id="@+id/lessive_mains"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/lessive_mains"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/lessive_machine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/lessive_machine"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+    <!-- /////////////////////////////////  vaisselle  ///////////////////////////////// -->
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_vaisselle"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+
+        <TextView
+            android:id="@+id/vaisselle_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+        <TextView
+            android:id="@+id/vaisselle_mains"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vaisselle_mains"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/vaisselle_machine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vaisselle_machine"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+    </LinearLayout>
+
+
+
+
+
+    <!-- /////////////////////////////////  accessoires de menages  ///////////////////////////////// -->
+
+
+
+
+
+      <LinearLayout
+        android:id="@+id/rayon_accessoires_menages"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/accessoires_menages_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+        <TextView
+            android:id="@+id/ballais_serpilleres"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ballais_serpilleres"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/sacs_poubelle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sacs_poubelle"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- /////////////////////////////////  hygienne cheveux  ///////////////////////////////// -->
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_hygienne_cheveux"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/hygienne_cheveux_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+        <TextView
+            android:id="@+id/shampoings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/shampoings"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/apres_shampoings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/apres_shampoings"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+        <TextView
+            android:id="@+id/masques_huiles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/masques_huiles"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/shampoings_homme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/shampoings_homme"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+
+    <!-- /////////////////////////////////  accessoires de menages  ///////////////////////////////// -->
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_hygienne_corps"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/hygienne_corps_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+        <TextView
+            android:id="@+id/savon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/savon"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/gels_douches"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/gels_douches"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+
+        <TextView
+            android:id="@+id/gels_douches_homme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/gels_douches_homme"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/gels_douches_enfant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/gels_douches_enfant"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+    <!-- /////////////////////////////////  baute homme  ///////////////////////////////// -->
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_baute_homme"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/baute_homme_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+        <TextView
+            android:id="@+id/baute_homme_creme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/baute_homme_creme"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/baute_homme_cheveux"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/baute_homme_cheveux"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+
+        <TextView
+            android:id="@+id/baute_homme_rasage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/baute_homme_rasage"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+
+    <!-- /////////////////////////////////  baute cheveux  ///////////////////////////////// -->
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_baute_cheveux"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/baute_cheveux_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+        <TextView
+            android:id="@+id/huiles_masques"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/huiles_masques"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/mousses_laques"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/mousses_laques"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+
+        <TextView
+            android:id="@+id/coloration_cheveux"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/coloration_cheveux"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/cheveux_accessoires"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cheveux_accessoires"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+
+    <!-- /////////////////////////////////  baute corps  ///////////////////////////////// -->
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_baute_corps"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/baute_corps_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+        <TextView
+            android:id="@+id/epilation_rasages"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/epilation_rasage"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/produits_solaires"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/produits_solaires"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+
+        <TextView
+            android:id="@+id/laits_hydratants"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/laits_hydratants"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/eau_de_toilette"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/gels_douches_enfant"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+
+    <!-- /////////////////////////////////  baute visage  ///////////////////////////////// -->
+
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_baute_visage"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/baute_visage_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+        <TextView
+            android:id="@+id/demaquillants_nettoyants"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/demaquillants_nettoyants"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/masques_gommages"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/masques_gommages"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+
+        <TextView
+            android:id="@+id/soin_visage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/soin_visage"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <TextView
+            android:id="@+id/maquillages"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/maquillages"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+    </LinearLayout>
+
+
+
+
+    <!-- /////////////////////////////////  baute mains et pieds  ///////////////////////////////// -->
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_baute_mains_pieds"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/baute_mains_pieds_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+        <TextView
+            android:id="@+id/ongles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ongles"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+    </LinearLayout>
+
+
+
+
+
+
+    <!-- /////////////////////////////////  maison cuisine  ///////////////////////////////// -->
+
+
+
+
+    <LinearLayout
+        android:id="@+id/rayon_cuisine"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        >
+
+        <TextView
+            android:id="@+id/cuisine_retour_rayon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retour_categorie"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+        <TextView
+            android:id="@+id/amballages"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/amballages"
+            android:textSize="18sp"
+            android:layout_marginStart="10dp"
+            android:paddingBottom="15dp"
+            android:paddingTop="15dp"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="les_sous_rayons"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+</LinearLayout>

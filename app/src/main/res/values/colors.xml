@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="com_facebook_button_background_color_focused_disabled">#3C5A99</color>
+    <color name="com_facebook_button_background_color_focused">#3C5A99</color>
+    <color name="com_facebook_button_border_color_focused">#3C5A99</color>
+
+    <color name="colorGrisClaire">#E6E6E6</color>
+    <color name="colorJauneclair">#d2d249</color>
+    <color name="colorBleuclair">#54b1d2</color>
+    <color name="colorVertclair">#56d294</color>
+    <color name="colorPresqueBlanc">#FFFFF0</color>
+    <color name="colorRougeClaire">#c6e97e92</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="beige">#FFFFF0</color>
+    <color name="rouge">#c6f1637e</color>
+    <color name="green">#fa08da01</color>
+    <color name="pasdeconnection">#87e4e4a1</color>
+
+
+    <color name="colorLiteKeyboard">#F3CACCCC</color>
+    <color name="colorWhite">#E0FFFFFF</color>
+    <color name="colorBleu">#2196F3</color>
+    <color name="colorVerte">#4CAF50</color>
+    <color name="colorOrange">#FF5722</color>
+    <color name="colorGris">#9E9E9E</color>
+    <color name="rectangleProfileOrange">#FF9D0E</color>
+
+    <color name="colorListview">#eeeeee</color>
+    <color name="whitetransparent">#DAFFFFFF</color>
+    <color name="quantum_grey">#afb5c8</color>
+</resources>

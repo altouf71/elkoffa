@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="bottomMargin">20dp</dimen>
+    <dimen name="leftMargin">20dp</dimen>
+    <dimen name="height">20dp</dimen>
+    <dimen name="width">20dp</dimen>
+    <dimen name="topMargin">20dp</dimen>
+    <dimen name="rateHeight">50dp</dimen>
+    <dimen name="rateWidth">50dp</dimen>
+
+</resources>

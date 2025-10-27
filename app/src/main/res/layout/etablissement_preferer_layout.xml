@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/colorWhite"
+    >
+
+    <TextView
+        android:id="@+id/preferer_titre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textSize="20sp"
+        android:text="@string/preferer_titre"
+        android:textAlignment="center"
+        android:lineHeight="50dp"
+        />
+
+
+
+    <ListView
+        android:id="@+id/prefererListview"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="20dp"
+        android:layout_marginTop="20dp"
+        android:background="@color/colorListview"
+        app:layout_constraintTop_toBottomOf="@+id/preferer_titre"
+        app:layout_constraintBottom_toTopOf="@id/button_preferer"
+        >
+    </ListView>
+
+
+
+
+    <RelativeLayout
+        android:id="@+id/button_preferer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        >
+
+
+    <Button
+        android:id="@+id/fermer_preferer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fermer"
+        android:layout_alignParentEnd="true"
+        android:onClick="onClickIcon"
+        />
+
+    </RelativeLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.residence.elkoffa">
+
+    <!--
+         The ACCESS_COARSE/FINE_LOCATION permissions are not required to use
+         Google Maps Android API v2, but you must specify either coarse or fine
+         location permissions for the 'MyLocation' functionality.
+    -->
+
+    <!-- If your app targets Android 13 (API level 33)
+     or higher, you must declare the NEARBY_WIFI_DEVICES permission. -->
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES"/>
+    <!-- If your app derives location information from Wi-Fi APIs,
+         don't include the "usesPermissionFlags" attribute. -->
+    <!--android:usesPermissionFlags="neverForLocation" />-->
+
+    <uses-permission
+        android:required="true"
+        android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission
+        android:required="true"
+        android:name="android.permission.CHANGE_WIFI_STATE"/>
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+
+
+    <application
+        android:usesCleartextTraffic="true"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_logo_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_logo_launcher"
+        android:supportsRtl="true"
+        android:name=".MyApplication"
+        >
+
+        <!--
+             The API key for Google Maps-based APIs is defined as a string resource.
+             (See the file "res/values/google_maps_api.xml").
+             Note that the API key is linked to the encryption key used to sign the APK.
+             You need a different API key for each encryption key, including the release key that is used to
+             sign the APK for publishing.
+             You can define the keys for the debug and release targets in src/debug/ and src/release/.
+        -->
+
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/ic_logo_elkoffa"
+            />
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="${mapsKey}"
+            />
+        <meta-data
+            android:name="com.facebook.sdk.ApplicationId"
+            android:value="@string/facebook_app_id"
+            />
+        <meta-data
+            android:name="com.facebook.sdk.ClientToken"
+            android:value="@string/facebook_client_token"
+            />
+
+<!--
+        <activity
+            android:name=".CommandeFinActivity"
+            android:label="@string/title_activity_maps">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        -->
+
+        <activity
+            android:name=".InitiationActivity"
+            android:label="@string/title_activity_maps"
+            android:exported="true"
+            android:theme="@style/AppTheme"
+            >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+<!--
+    <activity
+        android:name=".CustomTabActivity"
+        android:exported="true">
+        <intent-filter>
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.DEFAULT" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data android:scheme="@string/fb_login_protocol_scheme" />
+        </intent-filter>
+    </activity>
+    -->
+        <activity android:name=".UserLoging"
+            android:screenOrientation="fullSensor"
+            android:theme="@style/AppTheme"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity android:name=".RelogingActivity"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity android:name=".EtablissementActivity"
+            android:theme="@style/AppTheme"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity"/>
+
+        <activity android:name=".MapsActivity"
+            android:theme="@style/AppTheme"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity android:name=".NouvelleInscription"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity android:name=".ProfileActivity"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity android:name=".LivraisonActivity"
+            android:theme="@style/AppTheme"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity"
+            />
+
+        <activity android:name=".AdresseActivity"
+            android:theme="@style/AppTheme"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity"
+            />
+
+        <activity android:name=".ContactActivity"
+            android:theme="@style/AppTheme"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity"
+            />
+
+        <activity android:name=".ValidationActivity"
+            android:theme="@style/Theme.AppCompat"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity"
+            />
+
+        <activity android:name=".PanierActivity"
+            android:theme="@style/AppTheme"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity"/>
+
+        <activity android:name=".DetailProduitActivity"
+            android:theme="@style/AppTheme"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity"/>
+
+        <activity android:name=".FolderProduitActivity"
+            android:theme="@style/AppTheme"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity"/>
+
+        <activity android:name=".FolderModeActivite"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity"/>
+
+        <activity android:name=".SuiviActivity"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity"/>
+
+        <activity android:name=".ChoixMultiplesActivity"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity"/>
+
+        <activity android:name=".TrakingCommandeActivity"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity"/>
+
+        <activity android:name=".CommandeAnnulerActivity"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity"/>
+
+        <activity android:name=".CommandeRateActivity"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity"/>
+
+        <activity android:name=".CommandeFinActivity"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity android:name=".WifiShopingConnection"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity android:name=".HistoriqueAchatsAnneeActivity"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity android:name=".HistoriqueAchatsMoisActivity"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity"/>
+
+        <activity android:name=".Historique_Achats_Init_Activity"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity"/>
+
+        <activity android:name=".HistoriqueAchatsCommandeActivity"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:screenOrientation="fullSensor"
+            tools:ignore="LockedOrientationActivity"/>
+
+        <service
+            android:name=".FireBaseMessagingService"
+            android:enabled="true"
+            android:exported="true"
+            android:stopWithTask="false"
+            android:foregroundServiceType="connectedDevice"
+            android:permission="TODO">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+
+        <service
+            android:name=".ConnectionService"
+            android:label="@string/myservice"
+            android:exported="false"
+            android:enabled="true" />
+
+
+
+    </application>
+
+
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" tools:node="remove"/>
+
+
+</manifest>

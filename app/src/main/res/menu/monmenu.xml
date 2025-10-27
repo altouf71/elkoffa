@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/M_MENU"
+        android:title="@string/menuicon"
+        android:visible="true"
+        android:icon="@drawable/ic_icon_menu"
+        android:menuCategory="system"
+        app:showAsAction="always"
+        />
+<!--
+    <item
+        android:id="@+id/M_ELKOFFA"
+        android:title="@string/accueil"
+        android:visible="true"
+        android:icon="@drawable/ic_logo_elkoffa"
+        android:menuCategory="system"
+        app:showAsAction="ifRoom"
+        />
+-->
+    <item
+        android:id="@+id/M_PROFILE"
+        android:title="@string/profile"
+        android:visible="true"
+        android:icon="@drawable/ic_user_profile"
+        android:menuCategory="system"
+        app:showAsAction="ifRoom"
+        />
+
+    <item
+        android:id="@+id/M_PANIER"
+        android:title="@string/panier"
+        android:visible="true"
+        android:icon="@drawable/ic_panier"
+        android:menuCategory="system"
+        app:showAsAction="ifRoom"
+        />
+
+</menu>

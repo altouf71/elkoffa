@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    >
+
+
+
+    <RelativeLayout
+        android:id="@+id/contacts_livreur"
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.48"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/roundedpicturesview"
+        >
+
+
+        <TextView
+            android:id="@+id/commande_contact_titre_livreur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:gravity="center"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:text="LIVREUR"
+            />
+
+        <TextView
+            android:id="@+id/commande_contact_name_livreur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:gravity="center"
+            android:layout_below="@+id/commande_contact_titre_livreur"
+            android:layout_centerHorizontal="true"
+            />
+
+        <ImageView
+            android:id="@+id/commande_contact_image_livreur"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@+id/commande_contact_name_livreur"
+            android:layout_marginTop="5dp"
+            />
+
+
+
+    </RelativeLayout>
+
+
+
+
+    <RelativeLayout
+        android:id="@+id/contacts_etablissement"
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/contacts_livreur"
+        app:layout_constraintRight_toLeftOf="@+id/contacts_livreur"
+        app:layout_constraintWidth_percent="0.48"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/roundedpicturesview"
+        >
+
+
+        <TextView
+            android:id="@+id/commande_contact_titre_etablissement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:gravity="center"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:text="ETABLISSEMENT"
+            />
+
+
+        <TextView
+            android:id="@+id/commande_contact_name_etablissement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:gravity="center"
+            android:layout_below="@+id/commande_contact_titre_etablissement"
+            android:layout_centerHorizontal="true"
+            />
+
+        <ImageView
+            android:id="@+id/commande_contact_image_etablissement"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@+id/commande_contact_name_etablissement"
+            android:layout_marginTop="5dp"
+            />
+
+
+
+    </RelativeLayout>
+
+
+
+
+    <LinearLayout
+        android:id="@+id/historique_commande_layout"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:weightSum="10"
+        app:layout_constraintTop_toBottomOf="@+id/contacts_livreur"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="20dp"
+        >
+
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="5"
+            android:text="@string/titre_nom"
+            android:textStyle="bold"
+            />
+
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:text="@string/titre_prix"
+            android:textStyle="bold"
+            />
+
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/titre_qtt"
+            android:textStyle="bold"
+            />
+
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:text="@string/titre_totale"
+            android:textStyle="bold"
+            />
+
+    </LinearLayout>
+
+
+
+
+    <ListView
+        android:id="@+id/historique_commande_listview"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintHeight_percent="0.7"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/historique_commande_layout"
+        />
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/historique_commande_listview"
+        android:layout_marginTop="20dp"
+        >
+
+
+
+    </RelativeLayout>
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
